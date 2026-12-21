@@ -19,6 +19,7 @@ import BlogRoutes from "./blog/blog";
 import PopupRoutes from "./popupRoutes/popup";
 import MetaTagRoutes from "./metaTagRoutes/metaTag";
 import CacheRoutes from "./cacheRoutes/cacheRoutes";
+import ThemeRoutes from "./themeRoutes/theme";
 
 const route: Application = express();
 route.use("/api/meta-tags", MetaTagRoutes);
@@ -52,5 +53,7 @@ route.use("/api/popups", PopupRoutes);
 route.use("/api/admin/popups", PopupRoutes);
 route.use("/api/v1/popups", PopupRoutes);
 route.use("/api/v1/admin/popups", PopupRoutes);
+route.use("/api/theme", ThemeRoutes);
+route.use("/api/admin/theme", ThemeRoutes);
 
 export default route;
