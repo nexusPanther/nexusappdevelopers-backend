@@ -15,6 +15,15 @@ const SiteThemeSchema = new mongoose.Schema(
       type: Boolean,
       default: true,
     },
+    musicEnabled: {
+      type: Boolean,
+      default: true,
+    },
+    musicUrl: {
+      type: String,
+      default: "",
+      trim: true,
+    },
     bannerText: {
       type: String,
       default: "🎄 Merry Christmas & Happy Holidays! Wishing you joy, warmth & innovation. ✨",

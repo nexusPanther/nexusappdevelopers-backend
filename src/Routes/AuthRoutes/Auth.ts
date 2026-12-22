@@ -54,11 +54,11 @@ router.post("/logout", async (req, res) => {
 		if (token) {
 			await revokeToken(token);
 		}
-	} catch (_) {}
+	} catch (_) { }
 	res.clearCookie("nexus_session", { path: "/" });
 	return res.status(200).json({ status: true, message: "Logged out successfully" });
 });
 router.patch("/update-profile", upload.single("avatar"), passport.authenticate("jwt", { session: false }), updateAdminProfile as any);
-router.post("/change-password", passport.authenticate("jwt", { session: false }),changeAdminPassword as any);
+router.post("/change-password", passport.authenticate("jwt", { session: false }), changeAdminPassword as any);
 
 export default router;
